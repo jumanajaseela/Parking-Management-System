@@ -91,6 +91,7 @@ npm run dev
 * Mobile application support
 
 ## Screenshots
+
 <img width="1897" height="864" alt="Screenshot 2026-04-05 154808" src="https://github.com/user-attachments/assets/fd745a38-0262-4365-b7e8-4ba8e3f36fd9" />
 
 <img width="1895" height="864" alt="Screenshot 2026-04-05 154823" src="https://github.com/user-attachments/assets/035c54c3-83c6-4a34-8673-9a40931654d7" />
@@ -103,6 +104,8 @@ npm run dev
 
 <img width="1894" height="861" alt="Screenshot 2026-04-05 155352" src="https://github.com/user-attachments/assets/10b57d8a-a353-4b15-bb63-f233b3e35f0e" />
 
+**User Dashboard**
+
 <img width="1890" height="872" alt="Screenshot 2026-04-05 155455" src="https://github.com/user-attachments/assets/68dafb0a-9d92-4ead-848d-f7155ef3a82e" />
 
 <img width="1865" height="856" alt="Screenshot 2026-04-05 155512" src="https://github.com/user-attachments/assets/d1398988-45b5-41e7-9c4b-dd8e2171b095" />
@@ -112,6 +115,8 @@ npm run dev
 <img width="1907" height="690" alt="Screenshot 2026-04-05 155536" src="https://github.com/user-attachments/assets/6bd22503-a309-47c2-aba3-a4a38717318a" />
 
 <img width="1917" height="655" alt="Screenshot 2026-04-05 155551" src="https://github.com/user-attachments/assets/70b0fa05-4f27-4e24-b25f-5f3fc0ff0f61" />
+
+**Admin Dashboard**
 
 <img width="1881" height="873" alt="Screenshot 2026-04-05 155640" src="https://github.com/user-attachments/assets/27e2e6fc-8eb1-4680-a831-8cab4962bdda" />
 
