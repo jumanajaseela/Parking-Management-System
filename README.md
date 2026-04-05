@@ -89,3 +89,5 @@ npm run dev
 * Real-time parking slot visualization
 * QR code entry system
 * Mobile application support
+
+##Screenshots
